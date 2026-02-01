@@ -79,7 +79,7 @@ if submitted:
     # Make a dataframe for the new ticket and append it to the dataframe in session
     # state.
     recent_ticket_number = int(max(st.session_state.df.ID).split("-")[1])
-    today = datetime.datetime.now().strftime("%m-%d-%Y")
+    today = datetime.date.today()
     df_new = pd.DataFrame(
         [
             {
@@ -131,12 +131,18 @@ edited_df = st.data_editor(
     disabled=["ID", "Date Submitted"],
 )
 
+# Persist edits and keep dates consistent for charts.
+edited_df["Date Submitted"] = pd.to_datetime(
+    edited_df["Date Submitted"], errors="coerce"
+).dt.date
+st.session_state.df = edited_df
+
 # Show some metrics and charts about the ticket.
 st.header("Statistics")
 
 # Show metrics side by side using `st.columns` and `st.metric`.
 col1, col2, col3 = st.columns(3)
-num_open_tickets = len(st.session_state.df[st.session_state.df.Status == "Open"])
+num_open_tickets = len(edited_df[edited_df.Status == "Open"])
 col1.metric(label="Number of open tickets", value=num_open_tickets, delta=10)
 col2.metric(label="First response time (hours)", value=5.2, delta=-1.5)
 col3.metric(label="Average resolution time (hours)", value=16, delta=2)
