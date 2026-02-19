@@ -1,19 +1,47 @@
-# 🎫 Support tickets template
+# Support Ticket System
 
-A simple Streamlit app showing an internal tool that lets you create, manage, and visualize support tickets. 
+An AI-assisted support ticket management system built with Streamlit. Upload CSV files, security logs, or any structured log data and automatically generate, track, and visualize support tickets.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://support-tickets-template.streamlit.app/)
+**Live Demo:** [support-tickets-template.streamlit.app](https://support-tickets-template.streamlit.app/)
 
-### How to run it on your own machine
+---
 
-1. Install the requirements
+## What It Does
 
-   ```
-   $ pip install -r requirements.txt
-   ```
+- **Upload logs** — Attach CSV files, security logs, or any log format
+- **Auto-generate tickets** — Parses uploaded data and creates structured support tickets
+- **Track & manage** — View, update, and resolve tickets from a clean dashboard
+- **Visualize** — Charts and summaries of ticket status, priority, and trends
 
-2. Run the app
+---
 
-   ```
-   $ streamlit run streamlit_app.py
-   ```
+## Use Cases
+
+- Security operations teams triaging alerts from log files
+- IT support teams managing incidents from exported CSV data
+- Developers tracking issues from application logs
+- Anyone who needs to turn raw log data into actionable tickets
+
+---
+
+## Tech Stack
+
+- **Python 3**
+- **Streamlit** — Web dashboard
+- **Pandas** — CSV and log parsing
+- **Plotly** — Data visualization
+
+---
+
+## Installation
+
+```bash
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
+
+---
+
+## Requirements
+
+See `requirements.txt` for full dependency list.
