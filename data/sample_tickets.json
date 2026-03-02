@@ -1,0 +1,82 @@
+[
+  {
+    "ID": "TICKET-1001",
+    "Issue": "Network connectivity issues in the office",
+    "Status": "Open",
+    "Priority": "High",
+    "Date Submitted": "2023-06-05",
+    "Assignee": null
+  },
+  {
+    "ID": "TICKET-1002",
+    "Issue": "Software application crashing on startup",
+    "Status": "In Progress",
+    "Priority": "High",
+    "Date Submitted": "2023-06-08",
+    "Assignee": "alice@example.com"
+  },
+  {
+    "ID": "TICKET-1003",
+    "Issue": "Printer not responding to print commands",
+    "Status": "Closed",
+    "Priority": "Low",
+    "Date Submitted": "2023-06-10",
+    "Assignee": "bob@example.com"
+  },
+  {
+    "ID": "TICKET-1004",
+    "Issue": "Email server downtime",
+    "Status": "Open",
+    "Priority": "High",
+    "Date Submitted": "2023-06-12",
+    "Assignee": null
+  },
+  {
+    "ID": "TICKET-1005",
+    "Issue": "Data backup failure",
+    "Status": "In Progress",
+    "Priority": "Medium",
+    "Date Submitted": "2023-06-15",
+    "Assignee": "carol@example.com"
+  },
+  {
+    "ID": "TICKET-1006",
+    "Issue": "Login authentication problems",
+    "Status": "Open",
+    "Priority": "High",
+    "Date Submitted": "2023-06-18",
+    "Assignee": null
+  },
+  {
+    "ID": "TICKET-1007",
+    "Issue": "Website performance degradation",
+    "Status": "Closed",
+    "Priority": "Medium",
+    "Date Submitted": "2023-06-20",
+    "Assignee": "alice@example.com"
+  },
+  {
+    "ID": "TICKET-1008",
+    "Issue": "Security vulnerability identified",
+    "Status": "Open",
+    "Priority": "High",
+    "Date Submitted": "2023-06-22",
+    "Assignee": null
+  },
+  {
+    "ID": "TICKET-1009",
+    "Issue": "Hardware malfunction in the server room",
+    "Status": "In Progress",
+    "Priority": "High",
+    "Date Submitted": "2023-06-25",
+    "Assignee": "bob@example.com"
+  },
+  {
+    "ID": "TICKET-1010",
+    "Issue": "Employee unable to access shared files",
+    "Status": "Closed",
+    "Priority": "Low",
+    "Date Submitted": "2023-06-28",
+    "Assignee": "carol@example.com"
+  }
+]
