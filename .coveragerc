@@ -1,0 +1,12 @@
+[run]
+source = src/support_tickets
+omit =
+    tests/*
+    */__pycache__/*
+
+[report]
+show_missing = true
+fail_under = 70
+
+[html]
+directory = htmlcov
